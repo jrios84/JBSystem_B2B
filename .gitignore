@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+package-lock.json
+bun.lockb
+
+# Build output
+assets/dist/
+
+# Agent/skills directories
+.agents/
+.opencode/
+.zencoder/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# BigCommerce local assets (regenerados en build)
+assets/fonts/
+assets/js/dist/
+
+# Temporary files
+*.tmp
+*.temp
