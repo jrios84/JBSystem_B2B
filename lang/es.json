@@ -1,0 +1,1319 @@
+{
+    "header": {
+        "welcome_back": "Bienvenido de nuevo, {name}",
+        "need_help": "¿Necesitas ayuda?",
+        "wishlists": {
+            "name": "Listas de {name}",
+            "no_name": "Tus listas"
+        },
+        "messages": "Mensajes",
+        "store_credit": "Crédito en tienda:",
+        "quick_search": {
+            "stock_left": "en existencia"
+        },
+        "navigation": {
+            "shop_all": "Comprar en línea"
+        }
+    },
+    "footer": {
+        "brands": "Marcas populares",
+        "navigate": "Páginas",
+        "info": "Información",
+        "categories": "Categorías",
+        "call_us": "Llámanos: {phone_number}",
+        "consent_manager": "Administrar configuración de cookies",
+        "powered_by": "Desarrollado por",
+        "designed_by": "Diseñado por"
+    },
+    "header_ui": {
+        "toggle_menu": "Alternar menú",
+        "menu": "Menú"
+    },
+    "b2b_side_cart": {
+        "sku_added_to_cart": "{qty} × {sku} agregado al carrito"
+    },
+    "cookies_consent": {
+        "message": "Utilizamos cookies (y otras tecnologías similares) para recopilar datos y mejorar tu experiencia de compra.",
+        "accept": "Aceptar cookies",
+        "manage": "Administrar cookies"
+    },
+    "b2b": {
+        "heading": "Inicio",
+        "social": {
+            "latest_twitter": "Últimos tweets",
+            "latest_instagram": "Últimas publicaciones de Instagram"
+        },
+        "featured_category_prefix": "Comprar {name}"
+    },
+    "blog": {
+        "recent_posts": "Últimas noticias",
+        "label": "Noticias",
+        "posted_by": "Publicado por {name}",
+        "view_all": "Ver todos los artículos",
+        "related_products": "Productos en este artículo"
+    },
+    "unavailable": {
+        "hibernation_title": "Volveremos pronto",
+        "hibernation_message": "Gracias por visitarnos. Nuestra tienda no está disponible en este momento. Pedimos disculpas por los inconvenientes causados.",
+        "maintenance_title": "En mantenimiento",
+        "maintenance_message": "Esta tienda no está disponible en este momento debido a mantenimiento. Estará disponible nuevamente en breve. Pedimos disculpas por los inconvenientes causados."
+    },
+    "brands": {
+        "no_products": "No hay productos listados bajo esta marca."
+    },
+    "categories": {
+        "no_products": "No hay productos listados bajo esta categoría."
+    },
+    "checkout": {
+        "title": "Finalizar compra"
+    },
+    "conversions": {
+        "recent_sellers": {
+            "purchased": "comprado:",
+            "timing": "minutos atrás."
+        }
+    },
+    "b2b": {
+        "account": {
+            "not_active": "Necesitamos activar tu cuenta antes de que puedas iniciar sesión para ver los productos",
+            "orders": {
+                "order_placed": "Pedido realizado",
+                "total": "Total",
+                "dispatched_to": "Enviado a",
+                "status": "Estado",
+                "id": "Pedido #",
+                "download": "Descargar",
+                "return": "Devolver",
+                "details": "Detalles del pedido",
+                "review": "Escribir una reseña",
+                "invoice": "Factura"
+            },
+            "returns": {
+                "id": "Devolución #",
+                "options": "Opciones"
+            }
+        },
+        "save_cart": {
+            "add_new": "Agregar una nueva lista",
+            "add_new_link": "Agregar nueva lista",
+            "save_to_list": "o guardar este carrito en una lista: ",
+            "button_text": "Guardar carrito",
+            "sign_in": "Inicia sesión para guardar tu carrito"
+        },
+        "multi_add": {
+            "header_name": "SKU del artículo",
+            "header_quantity": "Cantidad",
+            "input_value": "Ingresa el SKU del artículo",
+            "submit": "Agregar todos los artículos a tu carrito",
+            "success": "Agregado a tu carrito",
+            "nav_item": "Ordenar múltiples SKU",
+            "upload_csv": "Subir CSV",
+            "csv_error": "Hay problemas con tu archivo CSV: ",
+            "csv_missing_sku_header": "Por favor asegúrate de tener un encabezado llamado 'sku' en la fila 1. ",
+            "csv_missing_qty_header": "Por favor asegúrate de tener un encabezado llamado 'qty' en la fila 1. ",
+            "adding_to_cart": "Agregando al carrito",
+            "sku_error": "Por favor completa los campos de SKU y cantidad"
+        },
+        "lockdown": {
+            "login_for_pricing": "Inicia sesión para ver precios",
+            "account_not_active": "Tu cuenta aún no está activa",
+            "login_to_purchase": "Por favor inicia sesión para realizar compras",
+            "login_required": "Todos los clientes deben iniciar sesión antes de realizar compras."
+        },
+        "header": {
+            "sku_text": "Agregar SKU al carrito",
+            "sku_button": "Agregar al carrito",
+            "sku_error_stock": "No tenemos suficiente de ese artículo en existencia para la cantidad que seleccionaste. Por favor intenta de nuevo."
+        },
+        "minimum_order_message": "El subtotal de tu carrito debe ser al menos {currency}{value} antes de que puedas realizar un pedido. Por favor aumenta tu pedido en {currency}{remaining}.",
+        "minimum_order_message_short": "Valor mínimo del pedido: {currency}{value}. Aumenta tu pedido en {currency}{remaining}.",
+        "account_bar": {
+            "account": {
+                "header_text": "Bienvenido de nuevo",
+                "link_text": "Ir a tu cuenta"
+            },
+            "orders": {
+                "header_text": "Historial de pedidos",
+                "link_text": "Ir a tus pedidos"
+            },
+            "call_us": {
+                "header_text": "¿Necesitas ayuda?",
+                "link_text": "Llámanos:"
+            },
+            "messages": {
+                "header_text": "Escríbenos un mensaje",
+                "link_text": "Ir a tus mensajes"
+            },
+            "returns": {
+                "header_text": "Organizar una devolución",
+                "link_text": "Ir a devoluciones"
+            }
+        },
+        "side_cart": {
+            "cart": "Tu carrito",
+            "empty_cart": "Tu carrito está vacío.<br>",
+            "quick_add_sku": "Agregar SKU rápidamente",
+            "total_items": "Total de artículos:",
+            "popup_messages": {
+                "qty_error": "No hay suficiente existencia.",
+                "sku_error": "Por favor completa los campos de SKU y cantidad"
+            },
+            "success": "agregado a tu carrito",
+            "sku_button": "Agregar"
+        },
+        "already_in_cart": "Tienes {number} en tu carrito",
+        "grid_ordering": {
+            "stock_unavailable": "Nivel de existencia no disponible",
+            "in_stock": "en existencia",
+            "out_of_stock": "Agotado",
+            "tax_inc": "inc.",
+            "tax_ex": "exc.",
+            "not_available": "N/D",
+            "make_selection_first": "Por favor selecciona cantidades antes de agregar al carrito.",
+            "add_selected": "Agregar seleccionados al carrito",
+            "adding_items": "Agregando artículos...",
+            "not_enough_stock": "No hay suficiente existencia",
+            "quantity_in_cart_and_stock": "{quantity} en carrito, {stock} en existencia",
+            "quantity_adjusted": "Cantidad ajustada a {quantity}",
+            "quantity_will_be_added": "Agregando {quantity} a tu carrito",
+            "adding_more": "{quantity} en carrito, agregando {adding}",
+            "quantity_in_cart": "{quantity} en carrito",
+            "low_stock_alert_1": "Hemos ajustado las cantidades de los artículos que están agotados.",
+            "low_stock_alert_2": "Por favor revisa el formulario y agrega al carrito de nuevo.",
+            "total": "Total",
+            "reset": "Restablecer formulario",
+            "item": "artículo",
+            "items": "artículos",
+            "low_stock": "Existencia baja"
+        }
+    },
+    "cart": {
+        "continue_shopping": "Haz clic aquí para continuar comprando",
+        "items": "{NUM, plural, =0{(0 artículos)} one {(# artículo)} other {(# artículos)}}",
+        "checkout": {
+            "address": {
+                "multiple": "finalizar compra con múltiples direcciones",
+                "or": "o"
+            },
+            "button": "Finalizar compra",
+            "empty_cart": "Tu carrito está vacío",
+            "title": "Haz clic aquí para proceder al pago",
+            "item": "Artículo",
+            "price": "Precio",
+            "quantity": "Cantidad",
+            "total": "Total",
+            "total_items": "Total de artículos",
+            "change": "Cambiar",
+            "subtotal": "Subtotal",
+            "enter_code": "Código de cupón / Certificado de regalo",
+            "gift_wrapping": "Envoltura de regalo",
+            "shipping": "Envío",
+            "grand_total": "Total general",
+            "select": "Seleccionar",
+            "update": "Actualizar costo de envío",
+            "sku": "SKU"
+        },
+        "preview": {
+            "checkout_now": "Finalizar compra ahora",
+            "checkout_multiple": "o finalizar compra con múltiples direcciones",
+            "view_cart": "Ver carrito"
+        },
+        "label": "Tu carrito ({quantity, plural, one {# artículo} other {# artículos}})",
+        "is_empty": "Tu carrito está vacío",
+        "invalid_entry_message": "[ENTRADA] no es una entrada válida",
+        "empty_cart_link": "Vaciar carrito",
+        "coupon_code": "Código de cupón",
+        "discount": "Descuento",
+        "gift_certificate": "Certificado de regalo",
+        "giftcertificate": "CertificadoDeRegalo",
+        "remove_file": "Eliminar este archivo",
+        "freeshipping": "Envío gratuito",
+        "reconfigure_product": "Configurar '{name}'",
+        "shipping_peritem": "Envío por artículo",
+        "confirm_delete": "¿Estás seguro de que quieres eliminar este artículo?",
+        "coupons": {
+            "empty_error": "Por favor ingresa tu código de cupón.",
+            "cancel": "Cancelar",
+            "add_code": "Agregar código",
+            "add_coupon": "Agregar cupón",
+            "button": "Aplicar",
+            "coupon_code": "Ingresa tu código de cupón",
+            "code_label": "Cupón ({code})",
+            "remove": "Eliminar"
+        },
+        "gift_certificates": {
+            "add_cert_code": "Agregar certificado",
+            "gift_certificate": "Certificado de regalo",
+            "code_label": "Certificado de regalo ({code})",
+            "cert_code": "Ingresa el código de tu certificado",
+            "remove": "Eliminar"
+        },
+        "shipping_estimator": {
+            "add_info": "Agregar información",
+            "select_a_country": "País",
+            "select_a_state": "Estado/Provincia",
+            "estimate_shipping": "Calcular envío",
+            "suburb_city": "Colonia/Ciudad",
+            "zip_postal_code": "Código postal",
+            "free_shipping": "Envío gratuito",
+            "hide_ups_rates": "Ocultar tarifas UPS",
+            "show_ups_rates": "Mostrar tarifas UPS",
+            "empty_country_error": "El campo País no puede estar vacío.",
+            "empty_province_error": "El campo Estado/Provincia no puede estar vacío."
+        },
+        "gift_wrapping": {
+            "title": "Envoltura de regalo",
+            "add": "Agregar",
+            "change": "Cambiar",
+            "remove": "Eliminar",
+            "choose_how": "Por favor elige cómo te gustaría que este artículo sea envuelto para regalo.",
+            "option_same": "Me gustaría envolver cada uno de este artículo usando las mismas opciones de envoltura",
+            "item_single": "Envoltura de regalo - {name}",
+            "item_multiple": "Artículo {index} - {name}",
+            "option_different": "Me gustaría envolver cada artículo por separado",
+            "choose_type": "Por favor elige un tipo de envoltura de regalo",
+            "gift_message": "Mensaje de regalo",
+            "remove_confirm": "¿Estás seguro de que quieres quitar la envoltura de regalo de este artículo?",
+            "preview": "Vista previa"
+        },
+        "added_to_cart": {
+            "what_next": "Agregaste a tu carrito",
+            "your_cart_contains": "Tu carrito contiene {num_products, plural, one {1 artículo} other {# artículos}}",
+            "proceed_to_checkout": "Proceder al pago",
+            "order_subtotal": "Subtotal del pedido",
+            "continue_shopping": "Continuar comprando",
+            "view_or_edit_cart": "Ver o editar tu carrito",
+            "you_might_also_like": "También te podría gustar"
+        }
+    },
+    "common": {
+        "store_credit": "Tienes <strong>{store_credit}</strong> de crédito en tienda. Para usarlo, simplemente realiza tu pedido y podrás elegir el crédito en tienda como método de pago cuando llegue el momento de pagar tu pedido.",
+        "store_credit_overview": "{credit} de Crédito en Tienda",
+        "generic_error": "¡Ups! Algo salió mal.",
+        "currency": "Seleccionar moneda: {code}",
+        "newsletter_signup": "Regístrate a nuestro boletín",
+        "form_submit": "Enviar",
+        "no_preference": "Sin preferencia",
+        "other_details": "Otros detalles",
+        "required": "Requerido",
+        "email_address": "Correo electrónico",
+        "edit": "Editar",
+        "not_applicable": "N/D",
+        "no": "No",
+        "yes": "Sí",
+        "from": "De",
+        "to": "a",
+        "cancel": "Cancelar",
+        "close": "Cerrar",
+        "or": "o",
+        "compare": "Comparar",
+        "sign_up": "Registrarse",
+        "login": "Iniciar sesión",
+        "logout": "Cerrar sesión",
+        "account": "Cuenta",
+        "cart": "Carrito",
+        "search": "Buscar",
+        "gift_cert": "Certificados de regalo",
+        "save": "Guardar",
+        "share": "Compartir",
+        "delete": "Eliminar",
+        "public": "Público",
+        "private": "Privado",
+        "view_all": "Ver todo",
+        "all": "Todos",
+        "paginator": {
+            "page_of": "Página {current} de {total}"
+        },
+        "prices_are_in": "Los precios están en {CODE}",
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "sorter": {
+            "relevance": "Relevancia",
+            "sort_by": "Ordenar por:",
+            "featured": "Artículos destacados",
+            "top_sellers": "Más vendidos",
+            "newest": "Artículos más nuevos",
+            "alpha_asc": "A a la Z",
+            "alpha_desc": "Z a la A",
+            "reviews": "Por reseña",
+            "price_asc": "Precio: Ascendente",
+            "price_desc": "Precio: Descendente"
+        },
+        "loading": "Cargando",
+        "month": "Mes",
+        "day": "Día",
+        "year": "Año",
+        "short_months": {
+            "1": "Ene",
+            "2": "Feb",
+            "3": "Mar",
+            "4": "Abr",
+            "5": "May",
+            "6": "Jun",
+            "7": "Jul",
+            "8": "Ago",
+            "9": "Sep",
+            "10": "Oct",
+            "11": "Nov",
+            "12": "Dic"
+        }
+    },
+    "compare": {
+        "button": "Comparar productos",
+        "header": "Comparando {products, plural, one {# Producto} other {# Productos}}",
+        "remove": "Eliminar",
+        "no_remove": "Se necesitan al menos 2 productos para hacer una comparación válida.",
+        "add_to_cart": "Agregar al carrito",
+        "no_compare": "Debes seleccionar al menos dos productos para comparar"
+    },
+    "category": {
+        "label": "Categorías",
+        "shop_by_price": "Comprar por precio",
+        "showing_all": "Mostrando {quantity} de {quantity}",
+        "showing_some": "Mostrando {count} de {total}",
+        "show_all": "Mostrar todo",
+        "show_100": "Mostrar 100 productos",
+        "show": "Mostrar",
+        "reset": "Restablecer",
+        "view_all": {
+            "name": "Todo de {category}"
+        }
+    },
+    "brand": {
+        "label": "Marcas",
+        "singular_label": "Marca:",
+        "view_brands": "Ver todas las marcas",
+        "all_brands": "Todas las marcas"
+    },
+    "gift_certificate": {
+        "heading": "Certificados de regalo",
+        "purchase": {
+            "heading": "Comprar certificado de regalo"
+        },
+        "redeem": {
+            "heading": "Redimir certificado de regalo",
+            "intro": "Para redimir un certificado de regalo en {store_name}, sigue los pasos simples a continuación.",
+            "item1": "Necesitas tu código único de certificado de regalo, que es parte del certificado de regalo que te fue enviado por correo electrónico como archivo adjunto. Se verá algo así como Z50-Y6K-COS-402.",
+            "item2": "Navega por la tienda y agrega artículos a tu carrito como lo harías normalmente.",
+            "item3": "Haz clic en el enlace '<a href=\"{cart_url}\">Ver carrito</a>' para ver el contenido de tu carrito de compras.",
+            "item4": "Ingresa tu código de certificado de regalo en la caja 'Redimir certificado de regalo' y haz clic en 'Ir'."
+        },
+        "balance": {
+            "heading": "Consultar saldo del certificado de regalo",
+            "intro": "Puedes consultar el saldo de un certificado de regalo ingresando el código en la caja a continuación."
+        }
+    },
+    "create_account": {
+        "heading": "Nueva cuenta",
+        "created": {
+            "heading": "Tu cuenta ha sido creada",
+            "intro": "Gracias por crear tu cuenta en {store_name}. Los detalles de tu cuenta han sido enviados por correo electrónico a <strong>{email}</strong>",
+            "continue": "Continuar comprando"
+        }
+    },
+    "login": {
+        "heading": "Iniciar sesión",
+        "field_email": "Correo electrónico:",
+        "field_password": "Contraseña:",
+        "submit_value": "Iniciar sesión",
+        "email_a_link": "Envíame un enlace para iniciar sesión",
+        "email_link_sent": "Si tu correo electrónico está registrado en nuestro sistema, te enviaremos un enlace de inicio de sesión con un clic",
+        "use_another_email": "Usar otra dirección de correo electrónico",
+        "forgot_password": "¿Olvidaste tu contraseña?",
+        "or": "o",
+        "create_account": "Crear cuenta",
+        "new_customer": {
+            "heading": "¿Nuevo cliente?",
+            "intro": "Crea una cuenta con nosotros y podrás:",
+            "fact1": "Finalizar compras más rápido",
+            "fact2": "Guardar múltiples direcciones de envío",
+            "fact3": "Acceder a tu historial de pedidos",
+            "fact4": "Rastrear nuevos pedidos",
+            "fact5": "Guardar artículos en tus listas",
+            "create_account": "Crear cuenta"
+        }
+    },
+    "reset_password": {
+        "heading": "Restablecer contraseña",
+        "intro": "Ingresa tu correo electrónico a continuación para solicitar una nueva contraseña. Se enviará un correo electrónico a la dirección a continuación con un enlace para verificar tu dirección de correo electrónico."
+    },
+    "account": {
+        "breadcrumb": "Tu cuenta",
+        "nav": {
+            "overview": "Resumen",
+            "orders": "Pedidos",
+            "returns": "Devoluciones",
+            "messages": "Mensajes ({num_new_messages})",
+            "wishlists": "Tus listas ({num_wishlists})",
+            "recently_viewed": "Vistos recientemente",
+            "settings": "Configuración de cuenta",
+            "addresses": "Direcciones",
+            "payment_methods": "Métodos de pago"
+        },
+        "mobile_nav": {
+            "messages": "Mensajes",
+            "wishlists": "Tus listas"
+        },
+        "addresses": {
+            "heading": "Direcciones",
+            "add_heading": "Agregar nueva dirección",
+            "primary": "Principal",
+            "phone": "Teléfono:",
+            "new_address": "Nueva dirección",
+            "no_addresses": "Actualmente no tienes direcciones agregadas a tu perfil"
+        },
+        "messages": {
+            "heading": "Mensajes",
+            "customer_said": "Tú dijiste:",
+            "merchant_said": "{store_name} dijo:"
+        },
+        "orders": {
+            "heading": "Pedidos",
+            "none": "No has realizado ningún pedido con nosotros. Cuando lo hagas, su estado aparecerá en esta página.",
+            "return": {
+                "already_returned": "Este pedido no contiene productos que puedan ser devueltos. ¿Ya devolvediste todos los artículos de este pedido?",
+                "back_button": "Volver",
+                "order_item": "Artículo",
+                "item_price": "Precio",
+                "quantity": "Cantidad a devolver",
+                "why": "¿Por qué estás devolviendo estos artículos?",
+                "reason": "Motivo de devolución",
+                "action": "Acción de devolución",
+                "comments": "Comentarios"
+            },
+            "gift_wrapping": "Envoltura de regalo:",
+            "refunded": "(Reembolsado)",
+            "refunded_quantity": "({qty} reembolsado)",
+            "return_item": "Devolver",
+            "return_items": "¿Devolver artículos?",
+            "order_placed": "Pedido realizado",
+            "last_update": "Última actualización",
+            "list": {
+                "order_number": "Pedido #{number}",
+                "product_details": "{num_products, plural, one {1 producto} other {# productos}} totalizando {cost}"
+            },
+            "details": {
+                "heading": "Pedido #{number}",
+                "order_contents": "Contenido del pedido",
+                "ship_to": "Enviar a",
+                "ship_to_multi": "Artículos enviados a {street}, {city}, {state}, {zip}, {country}",
+                "ship_to_multi_text": "El pedido será enviado a múltiples direcciones",
+                "bill_to": "Facturar a",
+                "how_to_pay": "Así es como puedes pagar tu pedido:",
+                "order_details": "Detalles del pedido",
+                "order_total": "Total del pedido:",
+                "order_status": "Estado del pedido:",
+                "payment_date": "Fecha del pedido:",
+                "payment_method": "Método de pago:",
+                "comments": "Comentarios del pedido",
+                "download_items": "Descargar artículos",
+                "card_ending": "terminando en {card}",
+                "shipments": {
+                    "date": "Fecha de envío",
+                    "method": "Método de envío",
+                    "link": "ID de seguimiento",
+                    "header": "Detalles de envío"
+                },
+                "actions": "Acciones",
+                "reorder": "Reordenar",
+                "return": "Devolver",
+                "print_invoice": "Imprimir factura"
+            },
+            "downloads": {
+                "heading": "Descargas del pedido #{number}",
+                "download_files_below": "A continuación puedes descargar los archivos de",
+                "expired_content": "El archivo ha expirado",
+                "days_remaining": "{number, plural, one {1 día} other {# días}}",
+                "downloads_remaining": "{number, plural, one {1 descarga} other {# descargas}} restantes",
+                "days_or_downloads": "o {number} descargas",
+                "remaining": "restantes"
+            }
+        },
+        "payment_methods": {
+            "heading": "Métodos de pago",
+            "payment_method": "Método de pago",
+            "billing_address": "Dirección de facturación",
+            "card_ending_in": "terminando en {last_four}",
+            "card_expiry": "{month}/{year}",
+            "new_payment_method": "Agregar nuevo método de pago",
+            "no_methods": "Actualmente no tienes métodos de pago agregados a tu cuenta",
+            "name_on_card": "Nombre en la tarjeta",
+            "credit_card_number": "Número de tarjeta de crédito",
+            "expiration": "Vencimiento",
+            "cvv": "CVV",
+            "card_types": {
+                "american_express": "American Express",
+                "credit_card": "Tarjeta de crédito",
+                "dankort": "Dankort",
+                "diners": "Diners Club",
+                "discover": "Discover",
+                "jcb": "JCB",
+                "maestro": "Maestro",
+                "mastercard": "Mastercard",
+                "visa": "Visa"
+            },
+            "billing_address_labels": {
+                "address_line_1": "Dirección línea 1",
+                "address_line_2": "Dirección línea 2",
+                "suburb_city": "Colonia/Ciudad",
+                "state_province": "Estado/Provincia",
+                "choose_state": "Selecciona un estado",
+                "country": "País",
+                "choose_country": "Selecciona un país",
+                "zip_postcode": "Código postal"
+            }
+        },
+        "returns": {
+            "heading": "Devoluciones",
+            "error_no_qty": "Por favor selecciona uno o más artículos para devolver.",
+            "none": "No has realizado ninguna devolución con nosotros. Cuando lo hagas, aparecerán en esta página.",
+            "new_return": "Nueva devolución",
+            "from_order": "Devolver artículos del pedido #{id}",
+            "date_requested": "Devolución solicitada",
+            "successful_heading": "Solicitud de devolución enviada",
+            "successful": "Tu devolución fue enviada exitosamente. Responderemos lo antes posible.",
+            "return": "Volver a pedidos",
+            "last_update": "Última actualización",
+            "reason": "Motivo de devolución",
+            "action": "Acción de devolución",
+            "comments": "Tus comentarios",
+            "submit_request": "Enviar solicitud de devolución",
+            "list": {
+                "return_number": "Devolución #{id}",
+                "product_details": "Devolviendo {num_products}"
+            },
+            "status": {
+                "pending": "Pendiente",
+                "received": "Recibido",
+                "authorized": "Autorizado",
+                "repaired": "Reparado",
+                "refunded": "Reembolsado",
+                "rejected": "Rechazado",
+                "cancelled": "Cancelado"
+            }
+        },
+        "settings": {
+            "heading": "Configuración de cuenta",
+            "first_name": "Nombre",
+            "last_name": "Apellido",
+            "email": "Correo electrónico",
+            "company": "Empresa",
+            "phone": "Número de teléfono",
+            "old_password": "Contraseña anterior",
+            "new_password": "Nueva contraseña",
+            "confirm_password": "Confirmar contraseña",
+            "update_details": "Actualizar datos"
+        },
+        "recent_items": {
+            "heading": "Vistos recientemente",
+            "no_items": "Los artículos que has visto recientemente en nuestro sitio aparecerán a continuación."
+        },
+        "wishlists": {
+            "heading": "Tus listas",
+            "tag_line": "Completa el formulario a continuación para crear una nueva lista. Haz clic en el botón 'Crear lista' cuando termines.",
+            "new": "Nueva lista",
+            "you_have_none": "No tienes listas, agrega una ahora.",
+            "empty_wishlist": "Tu lista está vacía. Cuando agregues artículos a tu lista, aparecerán aquí.",
+            "num_items": "Artículos",
+            "add_item": "Agregar a tu lista",
+            "remove_item": "Eliminar artículo",
+            "name": "Nombre de la lista",
+            "shared": "Compartida",
+            "action": "Acción",
+            "add": "Agregar nueva lista",
+            "delete_all": "Eliminar todo",
+            "edit": "Editar lista",
+            "view_heading": "Lista: {name}",
+            "share_intro": "Compartir esta lista:",
+            "num_products": "{num_products, plural, one {1 producto} other {# productos}}",
+            "create": "Crear nueva lista",
+            "save": "Guardar lista",
+            "delete_alert": "¿Estás seguro de que quieres eliminar tu(s) lista(s)? Esta acción no se puede deshacer.",
+            "create_new": "Crear nueva lista",
+            "add_to_default": "Agregar a tu lista",
+            "default_list_name": "Lista",
+            "enter_wishlist_name_error": "Debes ingresar un nombre para la lista."
+        }
+    },
+    "page": {
+        "label": "Enlaces rápidos",
+        "rss": {
+            "intro": "Los feeds RSS se usan para syndicar contenido que cambia regularmente en un sitio web, incluyendo este. Puedes abrir un feed RSS usando un lector de RSS y usarlo para ver si hay contenido nuevo en este sitio o puedes configurar un script del lado del servidor para analizar el feed y mostrarlo en tu sitio web.",
+            "heading": "Sindicación RSS",
+            "blog": {
+                "heading": "Publicaciones recientes del blog",
+                "intro": "El feed de publicaciones recientes contiene las últimas {limit} publicaciones del blog publicadas en {store}.",
+                "rss": "Últimas {limit} publicaciones del blog (RSS)",
+                "rss_atom": "Últimas {limit} publicaciones del blog (Atom)"
+            },
+            "products": {
+                "new": {
+                    "heading": "Productos nuevos",
+                    "intro": "El feed de productos más recientes contiene los últimos {limit} productos agregados a {store}.",
+                    "rss": "Últimos {limit} productos nuevos (RSS)",
+                    "rss_atom": "Últimos {limit} productos nuevos (Atom)"
+                },
+                "popular": {
+                    "heading": "Productos populares",
+                    "intro": "El feed de productos populares contiene los {limit} productos más populares en {store} según la calificación de los usuarios.",
+                    "rss": "Últimos {limit} productos populares (RSS)",
+                    "rss_atom": "Últimos {limit} productos populares (Atom)"
+                },
+                "featured": {
+                    "heading": "Productos destacados",
+                    "intro": "El feed de productos destacados contiene los últimos {limit} productos destacados en {store}.",
+                    "rss": "Últimos {limit} productos destacados (RSS)",
+                    "rss_atom": "Últimos {limit} productos destacados (Atom)"
+                }
+            },
+            "search": {
+                "heading": "Búsquedas de productos",
+                "intro1": "Los feeds de búsqueda de productos te permiten guardar tus búsquedas personalizadas de productos como un feed de syndicación que siempre se actualizará cuando haya nuevos resultados.",
+                "intro2": "Para crear un feed de búsqueda de productos, realiza una búsqueda estándar en {store} y al final de la página haz clic en una de las opciones de syndication."
+            }
+        }
+    },
+    "forms": {
+        "range": "Necesitas ingresar solo números entre: {limitTo} y {limitFrom}",
+        "contact_us": {
+            "full_name": "Nombre completo",
+            "email": "Correo electrónico",
+            "company": "Nombre de la empresa",
+            "phone": "Número de teléfono",
+            "order": "Número de pedido",
+            "rma": "Número RMA",
+            "question": "Comentarios/Preguntas",
+            "submit": "Enviar formulario",
+            "successful": "Hemos recibido tus comentarios y responderemos pronto si es necesario. <a href=\"{shopPath}\">Continuar</a>."
+        },
+        "create_account": {
+            "submit_value": "Crear cuenta"
+        },
+        "new_password": {
+            "heading": "Cambiar contraseña",
+            "password": "Nueva contraseña",
+            "password2": "Confirmar contraseña",
+            "submit_value": "Continuar"
+        },
+        "address": {
+            "add": {
+                "heading": "Agregar nueva dirección",
+                "description": "Usa el formulario a continuación para cambiar cualquier/todos los detalles de tu dirección de envío. Haz clic en el botón 'Guardar dirección' cuando termines."
+            },
+            "edit": {
+                "heading": "Actualizar dirección"
+            },
+            "confirm_delete": "¿Estás seguro de que quieres eliminar esta dirección?",
+            "submit_value": "Guardar dirección"
+        },
+        "payment_methods": {
+            "add": {
+                "heading": "Agregar método de pago"
+            },
+            "edit": {
+                "heading": "Actualizar método de pago"
+            },
+            "confirm_delete": "¿Estás seguro de que quieres eliminar este método de pago?",
+            "submit_value": "Guardar método de pago",
+            "first_name": "Nombre",
+            "last_name": "Apellido",
+            "company": "Nombre de la empresa",
+            "phone": "Número de teléfono",
+            "address1": "Dirección línea 1",
+            "address2": "Dirección línea 2",
+            "city": "Colonia/Ciudad",
+            "country": "País",
+            "state": "Estado/Provincia",
+            "postal_code": "Código postal",
+            "choose_country": "Selecciona un país",
+            "default_instrument": "Método de pago predeterminado"
+        },
+        "gift_certificate": {
+            "purchase": {
+                "to_name": "Nombre del destinatario",
+                "to_email": "Correo del destinatario",
+                "from_name": "Tu nombre",
+                "from_email": "Tu correo electrónico",
+                "message": "Mensaje opcional",
+                "amount": "Monto",
+                "theme": "Tema del certificado de regalo",
+                "custom_range": "(El valor debe estar entre {min} y {max})",
+                "agree": "Entiendo que los certificados de regalo expiran después de {days, plural, one {1 día} other {# días}}",
+                "agree2": "Acepto que los certificados de regalo no son reembolsables",
+                "preview": "Vista previa",
+                "preview_error": "Hubo un problema al cargar la vista previa. Por favor intenta de nuevo más tarde.",
+                "submit_value": "Agregar certificado de regalo al carrito"
+            },
+            "balance": {
+                "code": "Código del certificado de regalo",
+                "submit_value": "Consultar saldo"
+            }
+        },
+        "inbox": {
+            "order": "Pedido:",
+            "order_display": "Pedido #{id} - Realizado el {date} por {total}",
+            "subject": "Asunto",
+            "message": "Mensaje",
+            "submit_value": "Enviar mensaje",
+            "send_message": "Enviar un mensaje",
+            "clear_value": "Limpiar",
+            "no_orders": "Una vez que realices un pedido tendrás acceso completo para enviar mensajes desde esta página."
+        },
+        "search": {
+            "query": "Palabra clave de búsqueda",
+            "show": "Mostrar formulario de búsqueda",
+            "hide": "Ocultar formulario de búsqueda",
+            "title": "Búsqueda avanzada",
+            "price_range": "Rango de precio",
+            "by_price": "Buscar por precio",
+            "by_setting": "Buscar por configuración",
+            "search": "Buscar",
+            "free_shipping": {
+                "title": "Envío gratuito",
+                "free": "Solo envío gratuito",
+                "paid": "Solo envío con costo"
+            },
+            "featured_products": {
+                "title": "Productos destacados",
+                "enabled": "Solo productos destacados",
+                "disabled": "Solo productos no destacados"
+            },
+            "categories": "Categorías",
+            "did_you_mean": "¿Quisiste decir:",
+            "your_search_for": "Tu búsqueda de",
+            "no_match": "no coincide con ningún producto o información.",
+            "suggestions": {
+                "title": "Sugerencias:",
+                "line1": "Asegúrate de que todas las palabras estén escritas correctamente.",
+                "line2": "Prueba con diferentes palabras clave.",
+                "line3": "Prueba con palabras clave más generales."
+            },
+            "refine": "Refinar búsqueda",
+            "brand": "Marcas",
+            "searchsubs": "Buscar automáticamente en subcategorías"
+        },
+        "wishlist": {
+            "name": "Nombre de la lista:",
+            "public": "¿Compartir lista?"
+        },
+        "validate": {
+            "account": {
+                "edit": {
+                    "password": "Debes ingresar tu contraseña actual.",
+                    "first_name": "Debes ingresar un nombre.",
+                    "last_name": "Debes ingresar un apellido.",
+                    "phone": "Debes ingresar un número de teléfono."
+                },
+                "reorder": {
+                    "select_item": "Por favor selecciona uno o más artículos para reordenar."
+                },
+                "inbox": {
+                    "order": "Debes seleccionar un pedido.",
+                    "subject": "Debes ingresar un asunto.",
+                    "message": "Debes ingresar un mensaje."
+                }
+            },
+            "common": {
+                "name": "Debes ingresar tu nombre.",
+                "password": "Debes ingresar una contraseña.",
+                "password_match": "Tus contraseñas no coinciden.",
+                "email_address": "Por favor usa un correo electrónico válido, como usuario@ejemplo.com.",
+                "valid_email": "Debes ingresar un correo electrónico válido."
+            },
+            "contact": {
+                "email_address": "Por favor usa un correo electrónico válido, como usuario@ejemplo.com.",
+                "question": "Debes ingresar tu pregunta."
+            },
+            "gift": {
+                "to_name": "Debes ingresar un nombre de destinatario válido.",
+                "to_email": "Debes ingresar un correo electrónico de destinatario válido.",
+                "from_name": "Debes ingresar tu nombre.",
+                "from_email": "Debes ingresar un correo electrónico válido.",
+                "cert_theme": "Debes seleccionar un tema de certificado de regalo.",
+                "agree_terms": "Debes aceptar estos términos."
+            },
+            "payment_method": {
+                "credit_card_number": "Debes ingresar un número de tarjeta de crédito válido.",
+                "expiration": "Debes ingresar una fecha de vencimiento válida.",
+                "name_on_card": "Debes ingresar un nombre.",
+                "cvv": "Debes ingresar un CVV válido."
+            },
+            "reviews": {
+                "rating": "El campo 'Calificación' no puede estar vacío.",
+                "title": "El campo 'Asunto de la reseña' no puede estar vacío.",
+                "comment": "El campo 'Comentarios' no puede estar vacío."
+            }
+        }
+    },
+    "products": {
+        "view_full_description": "Ver descripción completa",
+        "current_stock": "en existencia",
+        "selling_fast": "¡Vendiendo rápido!",
+        "quantity": "Cantidad:",
+        "quantity_decrease": "Disminuir cantidad:",
+        "quantity_increase": "Aumentar cantidad:",
+        "purchase_units": "{quantity, plural, =0{0 unidades} one {# unidad} other {# unidades}}",
+        "max_purchase_quantity": "Compra máxima:",
+        "min_purchase_quantity": "Compra mínima:",
+        "related_products": "Productos relacionados",
+        "related_content": "Contenido relacionado",
+        "top": "Productos más populares",
+        "similar_by_views": "Los clientes también vieron",
+        "featured": "Productos destacados",
+        "file_option_set": "Actualmente: <a href=\"{url}\" target=\"_blank\">{name}</a>",
+        "new": "Productos nuevos",
+        "extra_info": "Información adicional",
+        "warranty": "Información de garantía",
+        "reviews": {
+            "title": "{reviews} Reseñas",
+            "hide": "Ocultar reseñas",
+            "new": "Escribir una reseña",
+            "show": "Mostrar reseñas",
+            "header": "{total, plural, =0{0 Reseñas} one {# Reseña} other {# Reseñas}}",
+            "link_to_review": "{total, plural, =0{Sin reseñas aún} one {# reseña} other {# reseñas}}",
+            "post_on_by": "Publicado por { name } el { date }",
+            "rating_label": "Calificación",
+            "select_rating": "Seleccionar calificación",
+            "anonymous_poster": "Desconocido",
+            "rating": {
+                "1": "1 estrella (peor)",
+                "2": "2 estrellas",
+                "3": "3 estrellas (promedio)",
+                "4": "4 estrellas",
+                "5": "5 estrellas (mejor)"
+            },
+            "write_a_review": "Escribir una reseña",
+            "form_write": {
+                "name": "Nombre",
+                "email": "Correo electrónico",
+                "subject": "Asunto de la reseña",
+                "comments": "Comentarios",
+                "submit_value": "Enviar reseña"
+            }
+        },
+        "videos": {
+            "header": "Videos",
+            "hide": "Ocultar videos",
+            "show": "Mostrar videos"
+        },
+        "add_to_cart": "Agregar al carrito",
+        "adding_to_cart": "Agregando…",
+        "buy_now": "Comprar ahora",
+        "options": "Opciones",
+        "none": "Ninguno",
+        "sku": "SKU:",
+        "upc": "UPC:",
+        "condition": "Condición:",
+        "availability": "Disponibilidad:",
+        "shipping": "Envío:",
+        "shipping_fixed": "{amount} (Costo de envío fijo)",
+        "shipping_free": "Envío gratuito",
+        "shipping_calculated": "Calculado al finalizar compra",
+        "sold_out": "0 en existencia",
+        "pre_order": "Pre-ordenar ahora",
+        "choose_options": "Elegir opciones",
+        "quick_view": "Vista rápida",
+        "compare": "Comparar",
+        "max_filesize": "El tamaño máximo del archivo es",
+        "filetypes": "los tipos de archivo son",
+        "choose_an_option": "Por favor elige una opción",
+        "select_one": "Por favor selecciona uno",
+        "description": "Descripción",
+        "price_with_tax": "inc. {tax_label}",
+        "price_without_tax": "exc. {tax_label}",
+        "including_tax": "Incluyendo impuesto",
+        "excluding_tax": "Excluyendo impuesto",
+        "weight": "Peso:",
+        "width": "Ancho:",
+        "height": "Alto:",
+        "depth": "Profundidad:",
+        "sizes_available": "Tamaños disponibles:",
+        "measurement": {
+            "metric": "cm",
+            "imperial": "in"
+        },
+        "on_sale": "Oferta",
+        "saving_percentage": "Ahorrar",
+        "you_save_opening_text": "Ahorras",
+        "gift_wrapping": "Envoltura de regalo:",
+        "gift_wrapping_available": "Opciones disponibles",
+        "quantity_min": "La cantidad mínima de compra es {quantity}",
+        "quantity_max": "La cantidad máxima de compra es {quantity}",
+        "bulk_pricing": {
+            "title": "Precios por volumen:",
+            "view": "Compra al por mayor y ahorra",
+            "modal_title": "Tarifas de descuento por volumen",
+            "instructions": "A continuación están las tarifas de descuento por volumen disponibles para cada artículo individual cuando compras cierta cantidad",
+            "range": "Compra {min} {max, plural, =0{o más} other {- #}}",
+            "percent": "y obtén {discount} de descuento",
+            "price": "y obtén {discount} de descuento",
+            "fixed": "y paga solo {discount} cada uno"
+        },
+        "cards": {
+            "label_quantity": "Cantidad",
+            "in_stock": "{quantity} en existencia",
+            "out_of_stock": "Agotado",
+            "low_stock": "Solo {quantity} en existencia",
+            "item_added": "Artículo agregado"
+        }
+    },
+    "invoice": {
+        "for_order": "Factura de {name} para el pedido #{id}",
+        "phone": "Teléfono: {number}",
+        "email": "Correo electrónico: {email}",
+        "order": "Pedido:",
+        "payment_method": "Método de pago:",
+        "order_date": "Fecha del pedido:",
+        "shipping_method": "Método de envío:",
+        "order_items": "Artículos del pedido",
+        "qty": "Cant.",
+        "code": "Código/SKU",
+        "shipping_address": "Dirección de envío",
+        "product_name": "Nombre del producto",
+        "price": "Precio",
+        "total": "Total",
+        "comments": "Comentarios"
+    },
+    "newsletter": {
+        "subscribe": "Suscríbete a nuestro boletín",
+        "subscribe_intro": "Recibe las últimas actualizaciones sobre productos nuevos y próximas ofertas",
+        "subscribe_submit": "Suscribirse",
+        "email_placeholder": "Tu correo electrónico",
+        "subscribed_heading": "¡Gracias por suscribirte!",
+        "subscribed_heading_error": "Ups...",
+        "subscribed_message": "Gracias por unirte a nuestra lista de correo. Se te enviará el próximo número de nuestro boletín en breve",
+        "unsubscribed_heading": "¡Desuscrito!",
+        "unsubscribed_message": "Ya no recibirás correos de marketing de <b>{store_name}</b>",
+        "popup_dismiss": "No gracias"
+    },
+    "social": {
+        "connect": "Síguenos"
+    },
+    "errors": {
+        "shipping_quote_failure": "Hubo un problema al obtener tu cotización de envío",
+        "state_error": "Hubo un problema al obtener los estados/provincias"
+    },
+    "search": {
+        "quick_search": {
+            "input_label": "Buscar",
+            "input_placeholder": "Buscar por palabra clave, marca o SKU"
+        },
+        "results": {
+            "form_label": "Palabra clave de búsqueda:",
+            "form_button_text": "Buscar",
+            "count": "{ count, plural, one {# resultado} other {# resultados} } para '{ search_query }'",
+            "quick_count": "{ count, plural, one {# resultado de producto} other {# resultados de productos} } para '{ search_query }'",
+            "product_count": "Productos ({count})",
+            "content_count": "Noticias e información ({count})"
+        },
+        "faceted": {
+            "filters": "Filtros",
+            "selected": {
+                "title": "Refinar por",
+                "rating-label": "Calificado con {rating, plural, one {# Estrella} other {# Estrellas}} o más",
+                "no-filters": "Sin filtros aplicados",
+                "clear-all": "Limpiar todo"
+            },
+            "range": {
+                "update": "Actualizar",
+                "min-placeholder": "Mín.",
+                "max-placeholder": "Máx."
+            },
+            "rating": {
+                "and-up": "y más"
+            },
+            "clear": "Limpiar",
+            "more": "Más",
+            "show-more": "Mostrar más",
+            "show-less": "Mostrar menos",
+            "show-filters": "Mostrar filtros",
+            "hide-filters": "Ocultar filtros",
+            "browse-by": "Navegar por"
+        },
+        "error": {
+            "empty_field": "El campo de búsqueda no puede estar vacío."
+        }
+    },
+    "page_not_found": {
+        "page_heading": "Error 404 - Página no encontrada",
+        "message": "Ups, parece que la página que buscas se mudó o ya no existe."
+    },
+    "server_error": {
+        "page_heading": "Algo salió mal...",
+        "message": "La tienda no está disponible en este momento, por favor intenta de nuevo en unos minutos"
+    },
+    "forbidden": {
+        "page_heading": "¡Lo sentimos! Por favor inicia sesión para continuar",
+        "if_you_were_signed_in": "Si habías iniciado sesión,",
+        "sign_in": "por favor inicia sesión de nuevo",
+        "to_continue": ", para continuar tu trabajo en una nueva sesión."
+    },
+    "sitemap": {
+        "page_title": "Mapa del sitio",
+        "show_all_link": "Mostrar todo"
+    },
+    "text_truncate": {
+        "view_more": "Ver más detalles",
+        "view_less": "Ocultar detalles"
+    },
+    "cookies": {
+        "accept": "Aceptar cookies"
+    },
+    "maintenance": {
+        "down": "En mantenimiento"
+    },
+    "optimized_checkout": {
+        "address": {
+            "address_line_1_label": "Dirección línea 1",
+            "address_line_1_required_error": "La dirección línea 1 es requerida",
+            "address_line_2_label": "Dirección línea 2",
+            "address_line_2_required_error": "La dirección línea 1 es requerida",
+            "address_not_recognized_heading": "No reconocimos tu dirección",
+            "city_label": "Ciudad",
+            "city_required_error": "La ciudad es requerida",
+            "company_name_label": "Nombre de la empresa",
+            "company_name_required_error": "La empresa es requerida",
+            "confirm_address_action": "Proceder con la dirección actual",
+            "confirm_address_text": "No pudimos encontrar una coincidencia para la dirección que ingresaste. Por favor confirma la dirección.",
+            "country_label": "País",
+            "country_required_error": "El país es requerido",
+            "custom_required_error": "{label} es requerido",
+            "custom_min_error": "{label} debe ser mayor que {min}",
+            "custom_max_error": "{label} debe ser menor que {max}",
+            "custom_valid_error": "{label} no es válido",
+            "edit_address_action": "Editar dirección",
+            "enter_address_action": "Ingresar una nueva dirección",
+            "first_name_label": "Nombre",
+            "first_name_required_error": "El nombre es requerido",
+            "last_name_label": "Apellido",
+            "last_name_required_error": "El apellido es requerido",
+            "phone_number_label": "Número de teléfono",
+            "phone_number_required_error": "El número de teléfono es requerido",
+            "postal_code_label": "Código postal",
+            "postal_code_required_error": "El código postal es requerido",
+            "select_country_action": "Selecciona un país",
+            "select_state_action": "Selecciona un estado",
+            "state_label": "Estado/Provincia",
+            "state_required_error": "Estado/Provincia es requerido",
+            "select": "Seleccionar",
+            "select_all": "Todos",
+            "select_none": "Ninguno"
+        },
+        "billing": {
+            "billing_address_heading": "Dirección de facturación",
+            "billing_heading": "Facturación",
+            "save_billing_address_error": "Ocurrió un error al guardar la dirección de facturación a tu cotización de precio. Por favor intenta de nuevo.",
+            "use_shipping_address_label": "Mi dirección de facturación es la misma que mi dirección de envío"
+        },
+        "cart": {
+            "based_on_currency_text": "Basado en {total} {code}",
+            "cart_heading": "Resumen del pedido",
+            "digital_item_text": "Artículo digital",
+            "discount_text": "Descuento",
+            "downloads_action": "Ir a descargas",
+            "edit_cart_action": "Editar carrito",
+            "estimated_total_text": "Total estimado",
+            "free_text": "Gratis",
+            "gift_certificate_text": "Certificado de regalo",
+            "handling_text": "Manipulación",
+            "item_count_text": "{count, plural, one{1 Artículo} other{# Artículos} }",
+            "print_action": "Imprimir",
+            "remove_action": "eliminar",
+            "see_all_action": "Ver todo",
+            "see_less_action": "Ver menos",
+            "shipping_text": "Envío",
+            "show_details_action": "Mostrar detalles",
+            "store_credit_text": "Crédito en tienda",
+            "subtotal_text": "Subtotal",
+            "taxes_text": "Impuestos",
+            "total_text": "Total"
+        },
+        "common": {
+            "cancel_action": "Cancelar",
+            "close_action": "Cerrar",
+            "continue_action": "Continuar",
+            "edit_action": "Editar",
+            "error_heading": "Algo salió mal",
+            "leave_warning": "¿Estás seguro de que quieres salir? Los datos que hayas ingresado pueden no ser guardados.",
+            "loading_text": "Cargando",
+            "ok_action": "Aceptar",
+            "optional_text": "(Opcional)",
+            "unavailable_error": "El pago no está disponible temporalmente. Por favor intenta de nuevo más tarde.",
+            "unavailable_heading": "El pago no está disponible temporalmente"
+        },
+        "customer": {
+            "checkout_as_guest_text": "¿Finalizando compra como <strong>huésped</strong>? Podrás guardar tus datos para crear una cuenta con nosotros más adelante.",
+            "continue_as_guest_action": "Continuar como huésped",
+            "create_account_action": "Crear cuenta",
+            "create_account_error": "Ocurrió un error al crear tu cuenta. Por favor intenta de nuevo.",
+            "create_account_success": "¡Tu cuenta ha sido creada!",
+            "create_account_text": "Crea una cuenta para pagos más rápidos en el futuro",
+            "create_account_to_continue_text": "¿No tienes una cuenta? <a href=\"/login.php?action=create_account\" target=\"_blank\">Crea una cuenta</a> para continuar.",
+            "customer_heading": "Cliente",
+            "email_invalid_error": "El correo electrónico debe ser válido",
+            "email_label": "Correo electrónico",
+            "email_required_error": "El correo electrónico es requerido",
+            "forgot_password_action": "¿Olvidaste tu contraseña?",
+            "guest_customer_text": "Cliente huésped",
+            "login_action": "Iniciar sesión ahora",
+            "login_text": "¿Ya tienes una cuenta?",
+            "password_confirmation_error": "Las contraseñas no coinciden",
+            "password_confirmation_label": "Confirmar contraseña",
+            "password_confirmation_required_error": "Este campo es requerido",
+            "password_label": "Contraseña",
+            "password_letter_required_error": "La contraseña debe contener una letra",
+            "password_minimum_character_label": "caracteres mínimo, sensible a mayúsculas/minúsculas",
+            "password_number_required_error": "La contraseña debe contener un número",
+            "password_over_maximum_length_error": "La contraseña es muy larga",
+            "password_required_error": "La contraseña es requerida",
+            "password_under_minimum_length_error": "La contraseña es muy corta",
+            "returning_customer_text": "Cliente recurrente",
+            "sign_in_action": "Iniciar sesión",
+            "sign_in_error": "El correo electrónico o la contraseña que ingresaste no son válidos.",
+            "sign_in_throttled_error": "Debido a demasiados intentos de inicio de sesión, por favor espera 10 segundos antes de intentar iniciar sesión de nuevo.",
+            "sign_out_action": "Cerrar sesión",
+            "sign_out_error": "Ocurrió un error al cerrar sesión. Por favor intenta de nuevo.",
+            "subscribe_to_newsletter_text": "Sí, me gustaría recibir actualizaciones."
+        },
+        "payment": {
+            "amazon_continue_action": "Continuar con Amazon",
+            "amazon_name_text": "Amazon Pay",
+            "credit_card_cvv_label": "CVV",
+            "credit_card_expiration_invalid_error": "La fecha de vencimiento debe ser una fecha futura válida en formato MM / AA",
+            "credit_card_expiration_label": "Vencimiento",
+            "credit_card_expiration_required_error": "La fecha de vencimiento es requerida",
+            "credit_card_name_label": "Nombre en la tarjeta",
+            "credit_card_name_required_error": "Se requiere el nombre completo",
+            "credit_card_cvv_invalid_error": "El CVV debe ser válido",
+            "credit_card_cvv_required_error": "El CVV es requerido",
+            "credit_card_cvv_help_text": "Para VISA y Mastercard, el CVV es un código de tres dígitos impreso en la parte posterior. Para American Express es un código de cuatro dígitos impreso en la parte frontal. El CVV es una medida de seguridad para asegurar que estás en posesión de la tarjeta.",
+            "credit_card_number_invalid_error": "El número de tarjeta de crédito debe ser válido",
+            "credit_card_number_label": "Número de tarjeta de crédito",
+            "credit_card_number_required_error": "El número de tarjeta de crédito es requerido",
+            "klarna_name_text": "Klarna",
+            "payment_cancelled": "El pago fue cancelado",
+            "payment_error": "Ocurrió un error al procesar tu pago. Por favor intenta de nuevo.",
+            "payment_heading": "Pago seguro",
+            "payment_method_disabled_error": "El método de pago seleccionado ya no es válido. Haz clic en Aceptar para ver los métodos de pago más actualizados.",
+            "payment_method_error": "Respuesta del proveedor de pago: {message}",
+            "payment_method_invalid_error": "Hay un problema al procesar tu pago desde esta tienda. Por favor contacta al vendedor para obtener ayuda o elige otro método de pago.",
+            "payment_method_label": "Método de pago",
+            "payment_method_unavailable_error": "Este proveedor de pago no está disponible temporalmente. Por favor intenta de nuevo más tarde.",
+            "payment_not_required_text": "No se requiere pago para este pedido.",
+            "paypal_continue_action": "Continuar con PayPal",
+            "paypal_description_text": "Paga usando tu cuenta de PayPal",
+            "paypal_name_text": "PayPal",
+            "place_order_action": "Realizar pedido",
+            "place_order_error": "Hubo un error al realizar tu pedido. Por favor contáctanos.",
+            "select_different_vco_card": "Selecciona una tarjeta diferente."
+        },
+        "redeemable": {
+            "applied_text": "Aplicado",
+            "apply_action": "Aplicar",
+            "apply_store_credit_after_action": "crédito en tienda para ordenar",
+            "apply_store_credit_before_action": "Aplicar",
+            "code_invalid_error": "El código del certificado de regalo o cupón es inválido",
+            "code_label": "Código del certificado de regalo o cupón",
+            "code_required_error": "Por favor ingresa un código de certificado de regalo o cupón",
+            "coupon_text": "Cupón",
+            "gift_certificate_remaining_text": "Restante",
+            "gift_certificate_text": "Certificado de regalo",
+            "remove_action": "Eliminar",
+            "store_credit_available_text": "Tu cuenta actualmente tiene {storeCredit} de crédito en tienda disponible en total",
+            "toggle_action": "Promo/Certificado de regalo"
+        },
+        "remote": {
+            "browser_unsupported": "El método de pago seleccionado requiere un navegador web diferente. Por favor elige otro método de pago.",
+            "connection_error": "Conexión al pago remoto rechazada, por favor intenta más tarde.",
+            "continue_with_text": "O continuar con",
+            "payment_method_error": "Hubo un error al recuperar tu método de pago remoto. Por favor intenta de nuevo.",
+            "session_error": "Tu sesión remota ha expirado. Por favor inicia sesión de nuevo.",
+            "shipping_address_error": "Hubo un error al recuperar tu dirección de envío remota. Por favor intenta de nuevo.",
+            "sign_out_action": "Cerrar sesión de {providerName}",
+            "sign_out_after_action": "para ver otros métodos de pago",
+            "sign_in_required_error": "Se requiere inicio de sesión remota antes del pago",
+            "sign_out_before_action": ""
+        },
+        "shipping": {
+            "cart_change_error": "Se detectó una actualización en tu carrito de compras y tus costos de envío disponibles han sido actualizados. Por favor selecciona de nuevo un método de envío para continuar.",
+            "enter_shipping_address_text": "Por favor ingresa una dirección de envío para ver las cotizaciones de envío",
+            "order_comment_label": "Comentarios del pedido",
+            "save_shipping_address_error": "Ocurrió un error al guardar la dirección de envío a tu cotización de precio. Por favor intenta de nuevo.",
+            "save_shipping_option_error": "Ocurrió un error al guardar la cotización de envío a tu pedido. Por favor intenta de nuevo.",
+            "select_shipping_address_text": "Por favor selecciona una dirección de envío para ver las cotizaciones de envío",
+            "shipping_address_heading": "Dirección de envío",
+            "shipping_heading": "Envío",
+            "shipping_method_label": "Método de envío",
+            "shipping_option_expired_error": "El precio de envío que se te cotizó ya no es válido. Haz clic en Aceptar para ver los precios de envío más actualizados.",
+            "shipping_option_expired_heading": "Tu precio de envío ha sido actualizado",
+            "view_shipping_options_action": "Ver otras opciones"
+        },
+        "social": {
+            "share_action": "Compartir",
+            "share_heading": "¡Cuéntales a tus amigos sobre tu compra!",
+            "tweet_action": "Twittear"
+        },
+        "terms_and_conditions": {
+            "agreement_required_error": "Por favor acepta los términos y condiciones",
+            "agreement_text": "Sí, acepto los términos y condiciones anteriores",
+            "agreement_with_link_text": "Sí, acepto los <a href=\"{url}\" target=\"_blank\">términos y condiciones</a>",
+            "terms_and_conditions_heading": "Términos y condiciones"
+        },
+        "order_confirmation": {
+            "order_number_text": "Tu número de pedido es <strong>{orderNumber}</strong>",
+            "order_pending_review_text": "Tu pedido nos fue enviado pero actualmente está esperando el pago. Una vez que recibamos el pago de tu pedido, se completará. Si ya proporcionaste los detalles de pago, procesaremos tu pedido manualmente y te enviaremos un correo electrónico cuando esté completado.",
+            "order_with_downloadable_digital_items_text": "Puedes descargar tus compras digitales haciendo clic en los enlaces de esta página, o iniciando sesión en tu cuenta en cualquier momento. También hay un enlace de descarga en tu correo electrónico de confirmación, que debería llegar en breve.",
+            "order_with_support_number_text": "Se enviará un correo electrónico con información sobre tu compra. Si tienes alguna pregunta sobre tu compra, envíanos un correo electrónico a <a ng-href=\"mailto:{supportEmail}?Subject=Pedido {orderNumber}\" target=\"_top\">{supportEmail}</a> o llámanos: <a href=\"tel://{supportPhoneNumber}\">{supportPhoneNumber}</a>.",
+            "order_without_downloadable_digital_items_text": "Una vez que recibamos tu pago, te enviaremos un correo electrónico de confirmación con un enlace para descargar tus compras digitales.",
+            "order_without_support_number_text": "Se enviará un correo electrónico con información sobre tu compra. Si tienes alguna pregunta sobre tu compra, envíanos un correo electrónico a <a ng-href=\"mailto:{supportEmail}?Subject=Pedido {orderNumber}\" target=\"_top\">{supportEmail}</a>.",
+            "thank_you_customer_heading": "¡Gracias {name}!",
+            "thank_you_heading": "¡Gracias!",
+            "order_status_update_facebook_messenger_heading": "Recibe actualizaciones instantáneas de tu pedido en Messenger"
+        }
+    },
+    "validation_messages": {
+        "valid_email": "Debes ingresar un correo electrónico válido.",
+        "password": "Debes ingresar una contraseña.",
+        "password_match": "Tus contraseñas no coinciden.",
+        "invalid_password": "Las contraseñas deben tener al menos 7 caracteres y contener caracteres alfabéticos y numéricos.",
+        "field_not_blank": " no puede estar vacío.",
+        "certificate_amount": "Debes ingresar un monto de certificado de regalo.",
+        "certificate_amount_range": "Debes ingresar un monto de certificado entre [MIN] y [MAX]",
+        "price_min_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_max_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_min_not_entered": "El precio mínimo es requerido.",
+        "price_max_not_entered": "El precio máximo es requerido.",
+        "price_invalid_value": "La entrada debe ser mayor que 0.",
+        "invalid_gift_certificate": "Por favor ingresa tu código de certificado válido."
+    },
+    "validation_fallback_messages": {
+        "valid_email": "Debes ingresar un correo electrónico válido.",
+        "password": "Debes ingresar una contraseña.",
+        "password_match": "Tus contraseñas no coinciden.",
+        "invalid_password": "Las contraseñas deben tener al menos 7 caracteres y contener caracteres alfabéticos y numéricos.",
+        "field_not_blank": " no puede estar vacío.",
+        "certificate_amount": "Debes ingresar un monto de certificado de regalo.",
+        "certificate_amount_range": "Debes ingresar un monto de certificado entre [MIN] y [MAX]",
+        "price_min_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_max_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_min_not_entered": "El precio mínimo es requerido.",
+        "price_max_not_entered": "El precio máximo es requerido.",
+        "price_invalid_value": "La entrada debe ser mayor que 0.",
+        "invalid_gift_certificate": "Por favor ingresa tu código de certificado válido."
+    },
+    "validation_default_messages": {
+        "valid_email": "Debes ingresar un correo electrónico válido.",
+        "password": "Debes ingresar una contraseña.",
+        "password_match": "Tus contraseñas no coinciden.",
+        "invalid_password": "Las contraseñas deben tener al menos 7 caracteres y contener caracteres alfabéticos y numéricos.",
+        "field_not_blank": "El campo no puede estar vacío.",
+        "certificate_amount": "Debes ingresar un monto de certificado de regalo.",
+        "certificate_amount_range": "Debes ingresar un monto de certificado entre [MIN] y [MAX]",
+        "price_min_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_max_evaluation": "El precio mínimo debe ser menor que el precio máximo.",
+        "price_min_not_entered": "El precio mínimo es requerido.",
+        "price_max_not_entered": "El precio máximo es requerido.",
+        "price_invalid_value": "La entrada debe ser mayor que 0.",
+        "invalid_gift_certificate": "Por favor ingresa tu código de certificado válido."
+    }
+}

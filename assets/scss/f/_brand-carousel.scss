@@ -1,0 +1,105 @@
+.brand-carousel-section {
+    padding: spacing("double") 0;
+
+    .page-heading {
+        margin-bottom: spacing("single");
+    }
+}
+
+.brand-carousel {
+    margin: 0 auto;
+    max-width: layout("max") + ($container-padding * 4);
+    padding: 0 spacing("quarter");
+    display: block;
+    position: relative;
+
+    .slick-list {
+        overflow: visible;
+    }
+
+    .slick-track {
+        display: flex;
+        align-items: center;
+    }
+
+    .slick-slide {
+        padding: 0 spacing("half");
+        display: flex;
+        justify-content: center;
+    }
+
+    .slick-prev,
+    .slick-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 10;
+        width: 40px;
+        height: 40px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+            background: #f5f5f5;
+        }
+
+        &::before {
+            color: $charcoal;
+            font-size: 24px;
+            line-height: 1;
+        }
+    }
+
+    .slick-prev {
+        left: -20px;
+    }
+
+    .slick-next {
+        right: -20px;
+    }
+}
+
+.brand-carousel__slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-carousel__link {
+    display: block;
+    padding: spacing("half");
+    transition: transform 0.2s ease-in-out;
+}
+
+.brand-carousel__image-container {
+    align-items: center;
+    border: 1px solid #e5e5e5;
+    display: flex;
+    height: remCalc(100px);
+    justify-content: center;
+    overflow: hidden;
+    width: remCalc(140px);
+}
+
+.brand-carousel__image {
+    max-height: remCalc(100px);
+    max-width: remCalc(130px);
+    object-fit: fill;
+    transition: filter 0.2s ease-in-out, transform 0.2s ease-in-out;
+
+    &:hover {
+        filter: grayscale(100%);
+        transform: scale(1.05);
+    }
+}
+
+.brand-carousel__name {
+    color: $charcoal;
+    font-weight: fontWeight("bold");
+    text-align: center;
+}

@@ -1,0 +1,3 @@
+{
+  "components/f/products/stock": "<div class=\"form-field form-field--stock\">\n  <label class=\"form-label form-label--alternate {{#unless product.out_of_stock}}form-label--stock{{else}}form-label--out-of-stock{{/unless}}\">\n      <span class=\"productView__stock {{#unless product.stock_level}}u-hiddenVisually{{/unless}}\"><span data-product-stock>{{product.stock_level}}</span> {{lang 'products.current_stock'}}</span>\n      {{#if product.out_of_stock}}\n          {{#if product.out_of_stock_message}}\n              {{product.out_of_stock_message}}\n              {{else}}\n              {{lang 'products.sold_out'}}\n          {{/if}}\n      {{/if}}\n  </label>\n</div>\n"
+}

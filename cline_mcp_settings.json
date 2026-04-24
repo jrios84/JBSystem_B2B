@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bigcommerce": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-bigcommerce"
+      ],
+      "env": {
+        "BIGCOMMERCE_STORE_HASH": "baneghovpl",
+        "BIGCOMMERCE_ACCESS_TOKEN": "f786g4ipfne440tq89qcyph61s252u1"
+      }
+    }
+  }
+}

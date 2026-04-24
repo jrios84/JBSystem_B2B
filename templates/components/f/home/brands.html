@@ -1,0 +1,74 @@
+{{#if brands}}
+<section
+  class="brandCarousel"
+  data-slick='{
+        "dots": true,
+        "infinite": false,
+        "mobileFirst": true,
+        "slidesToShow": 1,
+        "slidesToScroll": 1,
+        "responsive": [
+        {
+            "breakpoint": 2000,
+            "settings": {
+                "slidesToScroll": 6,
+                "slidesToShow": 6
+            }
+        },
+        {
+            "breakpoint": 1441,
+            "settings": {
+                "slidesToScroll": 5,
+                "slidesToShow": 5
+            }
+        },
+        {
+                "breakpoint": 1025,
+                "settings": {
+                    "slidesToScroll": 4,
+                    "slidesToShow": 4
+                }
+            },
+            {
+                "breakpoint": 769,
+                "settings": {
+                    "slidesToScroll": 3,
+                    "slidesToShow": 3
+                }
+            },
+            {
+                "breakpoint": 481,
+                "settings": {
+                    "slidesToScroll": 2,
+                    "slidesToShow": 2
+                }
+            }
+        ]
+    }'
+>
+  {{#each brands}}
+  <div class="productCarousel-slide">
+        <article class="card">
+            <figure class="card-figure">
+                <a href="{{url}}">
+                    <div class="card-img-container">
+                        {{> components/common/responsive-img
+                            image=image
+                            class="card-image"
+                            fallback_size=../theme_settings.brand_size
+                            lazyload=../theme_settings.lazyload_mode
+                            default_image=../theme_settings.default_image_brand
+                        }}
+                    </div>
+                </a>
+            </figure>
+            <div class="card-body">
+                <h4 class="card-title">
+                    <a href="{{url}}">{{name}}</a>
+                </h4>
+            </div>
+        </article>
+    </div>
+  {{/each}}
+</section>
+{{/if}}

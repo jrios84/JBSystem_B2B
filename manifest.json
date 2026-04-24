@@ -1,0 +1,2588 @@
+{
+  "regions": {
+    "pages/blog-post": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "blog_below_title"
+      },
+      {
+        "name": "blog_above_content"
+      },
+      {
+        "name": "blog_below_content"
+      },
+      {
+        "name": "blog_below_share"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/blog": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/brand": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/brands": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/cart": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "cart_below_totals"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/category": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_category_description"
+      },
+      {
+        "name": "below_category_description"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/checkout": [],
+    "pages/compare": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/contact-us": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/home": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "home_above_featured_categories"
+      },
+      {
+        "name": "home_below_featured_categories"
+      },
+      {
+        "name": "home_above_featured_products"
+      },
+      {
+        "name": "home_below_featured_products"
+      },
+      {
+        "name": "home_above_top_sellers"
+      },
+      {
+        "name": "home_below_top_sellers"
+      },
+      {
+        "name": "home_above_new_products"
+      },
+      {
+        "name": "home_below_new_products"
+      },
+      {
+        "name": "home_above_blog_summary"
+      },
+      {
+        "name": "home_below_blog_summary"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/order-confirmation": [],
+    "pages/product": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "product_above_title"
+      },
+      {
+        "name": "product_above_title--global"
+      },
+      {
+        "name": "product_below_title"
+      },
+      {
+        "name": "product_below_title--global"
+      },
+      {
+        "name": "product_below_brand"
+      },
+      {
+        "name": "product_below_brand--global"
+      },
+      {
+        "name": "product_below_price"
+      },
+      {
+        "name": "product_below_price--global"
+      },
+      {
+        "name": "product_below_short_description"
+      },
+      {
+        "name": "product_below_short_description--global"
+      },
+      {
+        "name": "product_above_description"
+      },
+      {
+        "name": "product_above_description--global"
+      },
+      {
+        "name": "product_below_description_title"
+      },
+      {
+        "name": "product_below_description_title--global"
+      },
+      {
+        "name": "product_below_description_body"
+      },
+      {
+        "name": "product_below_description_body--global"
+      },
+      {
+        "name": "product_below_videos"
+      },
+      {
+        "name": "product_below_videos--global"
+      },
+      {
+        "name": "product_above_info_table"
+      },
+      {
+        "name": "product_above_info_table--global"
+      },
+      {
+        "name": "product_below_info_table"
+      },
+      {
+        "name": "product_below_info_table--global"
+      },
+      {
+        "name": "product_below_warranty"
+      },
+      {
+        "name": "product_below_warranty--global"
+      },
+      {
+        "name": "product_below_description"
+      },
+      {
+        "name": "product_below_description--global"
+      },
+      {
+        "name": "product_above_reviews"
+      },
+      {
+        "name": "product_above_reviews--global"
+      },
+      {
+        "name": "product_below_reviews"
+      },
+      {
+        "name": "product_below_reviews--global"
+      },
+      {
+        "name": "product_above_cross_sell"
+      },
+      {
+        "name": "product_above_cross_sell--global"
+      },
+      {
+        "name": "product_above_related_products"
+      },
+      {
+        "name": "product_above_related_products--global"
+      },
+      {
+        "name": "product_below_related_products"
+      },
+      {
+        "name": "product_below_related_products--global"
+      },
+      {
+        "name": "product_above_similar_by_views"
+      },
+      {
+        "name": "product_above_similar_by_views--global"
+      },
+      {
+        "name": "product_below_similar_by_views"
+      },
+      {
+        "name": "product_below_similar_by_views--global"
+      },
+      {
+        "name": "product_below_cross_sell"
+      },
+      {
+        "name": "product_below_cross_sell--global"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/search": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/page": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_page_title"
+      },
+      {
+        "name": "below_page_title"
+      },
+      {
+        "name": "above_page_navigation"
+      },
+      {
+        "name": "below_page_navigation"
+      },
+      {
+        "name": "above_page_content"
+      },
+      {
+        "name": "below_page_content"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/sitemap": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/subscribed": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/unsubscribe": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/auth/create-account": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/auth/account-created": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/auth/forgot-password": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/auth/login": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/auth/new-password": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/gift-certificate/balance": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/gift-certificate/purchase": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/gift-certificate/redeem": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/errors/403": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/errors/404": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/errors/generic": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/unavailable/hibernation": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/unavailable/maintenance": [],
+    "pages/account/add-address": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/add-payment-method": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/add-return": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/add-wishlist": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/addresses": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/download-item": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/edit": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/edit-payment-method": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/inbox": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/payment-methods": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/recent-items": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/returns": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/wishlist-details": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/return-saved": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/wishlists": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/orders/all": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/orders/completed": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/orders/details": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/account/orders/invoice": [],
+    "pages/custom/page/page-full-width": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_page_title"
+      },
+      {
+        "name": "below_page_title"
+      },
+      {
+        "name": "above_page_navigation"
+      },
+      {
+        "name": "below_page_navigation"
+      },
+      {
+        "name": "above_page_content"
+      },
+      {
+        "name": "below_page_content"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ],
+    "pages/custom/page/multi-add-skus": [
+      {
+        "name": "above_header_banner--global"
+      },
+      {
+        "name": "above_header_banner"
+      },
+      {
+        "name": "above_header--global"
+      },
+      {
+        "name": "above_header"
+      },
+      {
+        "name": "below_header--global"
+      },
+      {
+        "name": "below_header"
+      },
+      {
+        "name": "header_bottom"
+      },
+      {
+        "name": "above_page_title"
+      },
+      {
+        "name": "below_page_title"
+      },
+      {
+        "name": "above_page_navigation"
+      },
+      {
+        "name": "below_page_navigation"
+      },
+      {
+        "name": "above_page_content"
+      },
+      {
+        "name": "below_page_content"
+      },
+      {
+        "name": "above_footer_banner--global"
+      },
+      {
+        "name": "above_footer_banner"
+      },
+      {
+        "name": "above_footer--global"
+      },
+      {
+        "name": "above_footer"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      },
+      {
+        "name": "below_footer"
+      },
+      {
+        "name": "below_footer--global"
+      }
+    ]
+  },
+  "templates": [
+    "layout/base",
+    "layout/empty",
+    "components/carousel",
+    "components/carousel-content",
+    "components/account/add-wishlist",
+    "components/account/address-list",
+    "components/account/edit-account",
+    "components/account/messages-form",
+    "components/account/messages-list",
+    "components/account/navigation",
+    "components/account/order-contents",
+    "components/account/orders-list",
+    "components/account/payment-methods-list",
+    "components/account/wishlist-item-list",
+    "components/account/wishlist-list",
+    "components/account/wishlist-paginator",
+    "components/account/returns-list",
+    "components/blog/post",
+    "components/brand/product-listing",
+    "components/brand/show-more",
+    "components/brand/sidebar",
+    "components/category/product-listing",
+    "components/category/show-more",
+    "components/category/sidebar",
+    "components/category/sort-box",
+    "components/category/shop-by-price",
+    "components/page/rss_feed",
+    "components/page/contact-us-form",
+    "components/gift-certificate/navigation",
+    "components/sitemap/links",
+    "components/social/instagram",
+    "components/social/twitter",
+    "components/social/connect",
+    "components/search/advanced-search",
+    "components/search/content-count",
+    "components/search/content-sort-box",
+    "components/search/product-count",
+    "components/search/heading",
+    "components/search/product-listing",
+    "components/search/quick-results",
+    "components/search/show-more",
+    "components/search/sidebar",
+    "components/amp/common/icon-defs",
+    "components/cart/content",
+    "components/cart/gift-certificate-input",
+    "components/cart/item-giftwrap",
+    "components/cart/item-options",
+    "components/cart/coupon-input",
+    "components/cart/preview",
+    "components/cart/shipping-quotes",
+    "components/cart/shipping-estimator",
+    "components/cart/status-messages",
+    "components/cart/totals",
+    "components/cart/page-title",
+    "components/cart/modals/gift-wrapping-form",
+    "components/cart/modals/configure-product",
+    "components/common/alert-error",
+    "components/common/alert-generic",
+    "components/common/alert-modal",
+    "components/common/alert-info",
+    "components/common/alert-success",
+    "components/common/body",
+    "components/common/cart-preview",
+    "components/common/currency-selector",
+    "components/common/footer",
+    "components/common/breadcrumbs",
+    "components/common/header",
+    "components/common/login-for-pricing",
+    "components/common/modal",
+    "components/common/navigation-list-alternate",
+    "components/common/navigation-dropdown",
+    "components/common/navigation-list",
+    "components/common/navigation-menu",
+    "components/common/navigation",
+    "components/common/paginator",
+    "components/common/product-options",
+    "components/common/payment-icons",
+    "components/common/responsive-img",
+    "components/common/quick-search",
+    "components/common/share",
+    "components/common/small-paginator",
+    "components/common/social-links",
+    "components/common/store-logo",
+    "components/common/search-box",
+    "components/common/subscription-form",
+    "components/common/version",
+    "components/common/wishlist-dropdown",
+    "components/common/wallet-buttons",
+    "components/common/forms/checkbox",
+    "components/common/forms/multiline",
+    "components/common/forms/date",
+    "components/common/forms/number",
+    "components/common/forms/password",
+    "components/common/forms/radio",
+    "components/common/forms/select",
+    "components/common/forms/selectortext",
+    "components/common/forms/text",
+    "components/faceted-search/index",
+    "components/faceted-search/show-more-facets",
+    "components/faceted-search/selected-facets",
+    "components/faceted-search/facets/hierarchy-children",
+    "components/faceted-search/facets/hierarchy",
+    "components/faceted-search/facets/multi",
+    "components/faceted-search/facets/range",
+    "components/faceted-search/facets/rating",
+    "components/f/blog/blog-post-card",
+    "components/f/blog/blog-product-card",
+    "components/f/blog/home-articles-list",
+    "components/f/blog/related-article",
+    "components/f/b2b/account-bar",
+    "components/f/b2b/add-to-list-response",
+    "components/f/b2b/body-lockdown",
+    "components/f/b2b/checkout-lockdown",
+    "components/f/b2b/list-added-response",
+    "components/f/b2b/quick-add-form",
+    "components/f/b2b/quick-add-response",
+    "components/f/b2b/save-cart",
+    "components/f/b2b/side-cart-actions",
+    "components/f/b2b/side-cart-content",
+    "components/f/b2b/side-cart-details",
+    "components/f/b2b/side-cart-quick-add-sku",
+    "components/f/b2b/side-cart",
+    "components/f/auth/login-form-email",
+    "components/f/auth/login-form",
+    "components/f/cart/add-list-form",
+    "components/f/cart/checkout-buttons",
+    "components/f/cart/item-count",
+    "components/f/footer/payment-icons",
+    "components/f/grid-list-switcher/switcher",
+    "components/f/global-banner/banner",
+    "components/f/animations/aos",
+    "components/f/animations/loading-animations",
+    "components/f/brand/product-listing",
+    "components/f/category/carousel",
+    "components/f/category/cards",
+    "components/f/category/product-listing",
+    "components/f/category/recent-items",
+    "components/f/category/show-all",
+    "components/f/category/header-title",
+    "components/f/category/show-amount",
+    "components/f/category/sub-categories",
+    "components/f/category/sub-category-children",
+    "components/f/header/header-cart",
+    "components/f/header/nav-utilities",
+    "components/f/header/top-utilities",
+    "components/f/featured-categories/featured",
+    "components/f/hero/carousel",
+    "components/f/hero/carousel-content",
+    "components/f/hero/hero",
+    "components/f/hero/storyboard",
+    "components/f/navigation/navigation-categories",
+    "components/f/navigation/navigation-dropdown",
+    "components/f/navigation/navigation-enclosed-dropdown",
+    "components/f/navigation/navigation-dropdown-megamenu-child",
+    "components/f/navigation/navigation-enclosed-expanded",
+    "components/f/navigation/navigation-enclosed-marketplace-dropdown",
+    "components/f/navigation/navigation-list",
+    "components/f/navigation/navigation-list-marketplace",
+    "components/f/newsletter-popup/popup",
+    "components/f/home/featured",
+    "components/f/home/new",
+    "components/f/home/top",
+    "components/f/home/recent",
+    "components/f/recent-sellers/recent-sellers-popup",
+    "components/f/pagebuilder/info",
+    "components/f/search/heading",
+    "components/f/search/content-listing",
+    "components/f/search/product-listing",
+    "components/f/social/twitter-feed",
+    "components/f/social/instagram-feed",
+    "components/f/tags/custom-tag",
+    "components/f/tags/sale-saving",
+    "components/f/tags/sale-tag",
+    "components/f/tags/selling-fast",
+    "components/f/swatches/performance-sizes",
+    "components/f/swatches/product-sizes",
+    "components/f/swatches/product-swatches",
+    "components/f/swatches/performance-swatches",
+    "components/f/products/card",
+    "components/f/products/related-article",
+    "components/f/products/recently-viewed",
+    "components/f/products/price",
+    "components/f/products/stock",
+    "components/f/products/watching",
+    "components/f/products/price-range",
+    "components/products/add-to-cart",
+    "components/products/bulk-discount-rates",
+    "components/products/buy-now",
+    "components/products/card",
+    "components/products/description-tabs",
+    "components/products/description",
+    "components/products/event-date",
+    "components/products/featured",
+    "components/products/extra-information",
+    "components/products/grid",
+    "components/products/filter",
+    "components/products/list-item",
+    "components/products/new",
+    "components/products/price-range",
+    "components/products/price",
+    "components/products/product-view",
+    "components/products/quick-view",
+    "components/products/ratings",
+    "components/products/related",
+    "components/products/reviews",
+    "components/products/schema",
+    "components/products/tabs",
+    "components/products/top",
+    "components/products/list",
+    "components/products/videos",
+    "components/products/carousel",
+    "components/products/customizations/checkbox",
+    "components/products/customizations/file",
+    "components/products/customizations/select",
+    "components/products/customizations/text",
+    "components/products/customizations/textarea",
+    "components/products/modals/writeReview",
+    "components/products/options/date",
+    "components/products/options/input-checkbox",
+    "components/products/options/input-file",
+    "components/products/options/input-numbers",
+    "components/products/options/input-text",
+    "components/products/options/product-list",
+    "components/products/options/set-radio",
+    "components/products/options/set-select",
+    "components/products/options/swatch",
+    "components/products/options/textarea",
+    "components/products/options/set-rectangle",
+    "pages/blog-post",
+    "pages/blog",
+    "pages/brand",
+    "pages/brands",
+    "pages/cart",
+    "pages/category",
+    "pages/checkout",
+    "pages/compare",
+    "pages/contact-us",
+    "pages/home",
+    "pages/order-confirmation",
+    "pages/product",
+    "pages/search",
+    "pages/page",
+    "pages/sitemap",
+    "pages/subscribed",
+    "pages/unsubscribe",
+    "pages/auth/create-account",
+    "pages/auth/account-created",
+    "pages/auth/forgot-password",
+    "pages/auth/login",
+    "pages/auth/new-password",
+    "pages/gift-certificate/balance",
+    "pages/gift-certificate/purchase",
+    "pages/gift-certificate/redeem",
+    "pages/errors/403",
+    "pages/errors/404",
+    "pages/errors/generic",
+    "pages/unavailable/hibernation",
+    "pages/unavailable/maintenance",
+    "pages/account/add-address",
+    "pages/account/add-payment-method",
+    "pages/account/add-return",
+    "pages/account/add-wishlist",
+    "pages/account/addresses",
+    "pages/account/download-item",
+    "pages/account/edit",
+    "pages/account/edit-payment-method",
+    "pages/account/inbox",
+    "pages/account/payment-methods",
+    "pages/account/recent-items",
+    "pages/account/returns",
+    "pages/account/wishlist-details",
+    "pages/account/return-saved",
+    "pages/account/wishlists",
+    "pages/account/orders/all",
+    "pages/account/orders/completed",
+    "pages/account/orders/details",
+    "pages/account/orders/invoice",
+    "pages/custom/page/page-full-width",
+    "pages/custom/page/multi-add-skus"
+  ]
+}

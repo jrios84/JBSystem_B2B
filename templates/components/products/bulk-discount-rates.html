@@ -1,0 +1,236 @@
+{{#if bulk_discount_rates.length}}
+    {{#if product}}<dt class="productView-info-name">{{lang 'products.bulk_pricing.title'}}</dt>{{/if}}
+    <dd class="productView-info-value">
+        <a href="{{url}}"
+           {{#unless is_ajax }}data-reveal-id="bulkPricingModal{{#if id}}-{{id}}-{{$index}}{{/if}}"{{/unless}}>
+            {{lang 'products.bulk_pricing.view'}}
+        </a>
+    </dd>
+    <div id="bulkPricingModal{{#if id}}-{{id}}-{{$index}}{{/if}}" class="modal modal--small" data-reveal>
+        <div class="modal-header">
+            <h2 class="modal-header-title">{{lang 'products.bulk_pricing.modal_title'}}</h2>
+            <a href="#" class="modal-close" aria-label="Close"><span aria-hidden="true">&#215;</span></a>
+        </div>
+        <div class="modal-body">
+            <p>{{lang 'products.bulk_pricing.instructions'}}</p>
+            <ul>
+                {{#each bulk_discount_rates}}
+                <li>
+                    {{lang 'products.bulk_pricing.range' min=min max=max}}
+                    {{#if type '===' 'percent'}}
+                    {{lang 'products.bulk_pricing.percent' discount=discount.formatted}}
+                    {{/if}}
+                    {{#if type '===' 'fixed'}}
+                    {{lang 'products.bulk_pricing.fixed' discount=discount.formatted}}
+                    {{/if}}
+                    {{#if type '===' 'price'}}
+                    {{lang 'products.bulk_pricing.price' discount=discount.formatted}}
+                    {{/if}}
+                </li>
+                {{/each}}
+            </ul>
+        </div>
+    </div>
+
+
+
+<div class="c-pdp-stock-variant">
+    <h2 class="cpx-h2 c-pdp-stock-variant__title">Existencias disponibles</h2>
+    
+    <div class="jb-stock-list">
+        
+        <div class="jb-accordion-item">
+            <button type="button" class="jb-accordion-header">
+                <div class="jb-header-content">
+                    <span class="jb-title">Bodega 784</span>
+                    <span class="jb-stock">13 Pzas</span>
+                    <span class="jb-price">$18,579.00</span>
+                </div>
+                <span class="jb-icon">▼</span>
+            </button>
+            
+            <div class="jb-accordion-body">
+                <div class="jb-body-inner">
+                    <div class="jb-row jb-row--header">
+                        <span>Escala</span>
+                        <span>Rango</span>
+                        <span class="u-text-right">Precio</span>
+                    </div>
+                    <div class="jb-row">
+                        <span class="u-muted">Precios escalonados</span>
+                        <span>1 - 2 Pzas</span>
+                        <span class="jb-price-small">$18,579.00</span>
+                    </div>
+                    <div class="jb-row">
+                        <span></span>
+                        <span>3 - 5 Pzas</span>
+                        <span class="jb-price-small">$18,428.00</span>
+                    </div>
+                    <div class="jb-row">
+                        <span></span>
+                        <span>6 - 10 Pzas</span>
+                        <span class="jb-price-small">$18,277.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="jb-accordion-item">
+            <button type="button" class="jb-accordion-header">
+                <div class="jb-header-content">
+                    <span class="jb-title">Bodega 367</span>
+                    <span class="jb-stock">19 Pzas</span>
+                    <span class="jb-price">$21,679.00</span>
+                </div>
+                <span class="jb-icon">▼</span>
+            </button>
+            
+            <div class="jb-accordion-body">
+                <div class="jb-body-inner">
+                    <div class="jb-row jb-row--header">
+                        <span>Escala</span>
+                        <span>Rango</span>
+                        <span class="u-text-right">Precio</span>
+                    </div>
+                    <div class="jb-row">
+                        <span class="u-muted">Precios escalonados</span>
+                        <span>1 - 5 Pzas</span>
+                        <span class="jb-price-small">$21,679.00</span>
+                    </div>
+                    <div class="jb-row">
+                        <span></span>
+                        <span>6 - 12 Pzas</span>
+                        <span class="jb-price-small">$21,120.00</span>
+                    </div>
+                    <div class="jb-row">
+                        <span></span>
+                        <span>13 - 20 Pzas</span>
+                        <span class="jb-price-small">$20,500.00</span>
+                    </div>
+                    <div class="jb-row">
+                        <span></span>
+                        <span>21 o más pzas.</span>
+                        <span class="jb-price-small">$19,900.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    /* Contenedor Principal */
+    .c-pdp-stock-variant { margin: 25px 0; font-family: 'Open Sans', sans-serif; }
+    .c-pdp-stock-variant__title { font-size: 1.2rem; font-weight: bold; margin-bottom: 15px; color: #FFF; }
+
+    /* Estilo del Item */
+    .jb-accordion-item {
+        border: 1px solid #cccccc;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        background: #ffffff;
+        overflow: hidden;
+    }
+
+    /* Cabecera del Botón */
+    .jb-accordion-header {
+        width: 100%;
+        background: #e5e5e5;
+        border: none;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+    .jb-accordion-header:hover { background: #cccccc; }
+
+    .jb-header-content {
+        display: flex;
+        flex: 1;
+        justify-content: space-between;
+        margin-right: 20px;
+        font-size: 0.95rem;
+    }
+
+    .jb-title { font-weight: 700; color: #333333; min-width: 100px; text-align: left; }
+    .jb-stock { color: #54585A; }
+    .jb-price { font-weight: 700; color: #333333; }
+    .jb-icon { font-size: 12px; transition: transform 0.3s; color: #54585A; }
+
+    /* Cuerpo que se expande */
+    .jb-accordion-body {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+        background: #ffffff;
+    }
+
+    /* Estado Activo */
+    .jb-accordion-item.is-active .jb-accordion-body {
+        max-height: 500px;
+        border-top: 1px solid #cccccc;
+    }
+    .jb-accordion-item.is-active .jb-icon { transform: rotate(180deg); }
+    .jb-accordion-item.is-active .jb-accordion-header { background: #cccccc; }
+
+    /* Estilo de la tabla interna */
+    .jb-body-inner { padding: 15px; }
+    .jb-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid #e5e5e5;
+        font-size: 0.9rem;
+        color: #333333;
+    }
+    .jb-row--header { font-weight: bold; background: #f5f5f5; padding: 5px 10px; border-radius: 4px; margin-bottom: 5px; color: #333333; }
+    .jb-price-small { color: #cc4749; font-weight: 700; }
+    .u-text-right { text-align: right; }
+    .u-muted { color: #54585A; }
+</style>
+
+<script>
+(function() {
+    function initStockAccordion() {
+        // Usamos delegación de eventos para que funcione incluso si el HTML se recarga por AJAX
+        const container = document.querySelector('.jb-stock-list');
+        if (!container) return;
+
+        // Limpiamos eventos previos para evitar doble click
+        container.onclick = function(e) {
+            const header = e.target.closest('.jb-accordion-header');
+            if (!header) return;
+
+            const item = header.closest('.jb-accordion-item');
+            
+            // Alternar el actual
+            item.classList.toggle('is-active');
+            
+            // Opcional: Cerrar los demás al abrir uno
+            /*
+            document.querySelectorAll('.jb-accordion-item').forEach(other => {
+                if (other !== item) other.classList.remove('is-active');
+            });
+            */
+        };
+    }
+
+    // Ejecutar al cargar la página
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initStockAccordion);
+    } else {
+        initStockAccordion();
+    }
+
+    // Re-ejecutar cuando BigCommerce cambie el producto (AJAX)
+    if (window.jQuery) {
+        $(document).ajaxComplete(function() {
+            initStockAccordion();
+        });
+    }
+})();
+</script>
+{{/if}}
